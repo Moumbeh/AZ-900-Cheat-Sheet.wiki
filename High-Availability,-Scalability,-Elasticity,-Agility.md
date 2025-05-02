@@ -23,7 +23,7 @@ Service delivery model over the internet (cloud). This includes, but is not limi
 
 * High availability is the agreed-upon level of operational uptime for the system. It is a simple calculation of system uptime versus the system's lifetime.
 
-availability = uptime/(uptime + downtime)
+> availability = uptime/(uptime + downtime)
 
 **References**
 https://learn.microsoft.com/en-us/azure/reliability/concept-business-continuity-high-availability-disaster-recovery
